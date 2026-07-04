@@ -1,0 +1,23 @@
+PS C:\Users\red\Downloads\my-make-master> tree . /F
+폴더 PATH의 목록입니다.
+볼륨 일련 번호는 AE2E-9029입니다.
+C:\USERS\RED\DOWNLOADS\MY-MAKE-MASTER
+│  .gitignore
+│  Makefile
+│  README.md
+│  run_example.sh
+│
+├─.vscode
+│      launch.json
+│      tasks.json
+│
+├─example
+│      myexam.cc
+│
+├─include
+│  └─Foo
+│          MyFoo.hh
+│
+└─src
+    └─Foo
+            MyFoo.cc
